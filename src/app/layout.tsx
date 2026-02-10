@@ -29,6 +29,7 @@ export default function RootLayout({
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
         {children}
+        <script src="https://crm.llgai.app/chatbot-widget.js" data-widget-id="ff49213b-2c68-4994-ad8c-ae0b114f0a3e" async></script>
       </body>
     </html>
   );

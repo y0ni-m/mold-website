@@ -27,9 +27,10 @@ export default function LocationsPage() {
             <div className="hidden md:flex items-center space-x-8">
               <Link href="/services" className="text-gray-600 hover:text-teal-600 transition">Services</Link>
               <Link href="/locations" className="text-teal-600 font-medium">Locations</Link>
+              <Link href="/blog" className="text-gray-600 hover:text-teal-600 transition">Blog</Link>
               <Link href="/#about" className="text-gray-600 hover:text-teal-600 transition">About</Link>
               <Link href="/#contact" className="text-gray-600 hover:text-teal-600 transition">Contact</Link>
-              <a href="tel:1-800-MOLD-FLA" className="bg-teal-600 text-white px-4 py-2 rounded-lg hover:bg-teal-700 transition">
+              <a href="tel:9542310508" className="bg-teal-600 text-white px-4 py-2 rounded-lg hover:bg-teal-700 transition">
                 Call Now
               </a>
             </div>
@@ -201,10 +202,10 @@ export default function LocationsPage() {
               Get Free Quote
             </Link>
             <a
-              href="tel:1-800-MOLD-FLA"
+              href="tel:9542310508"
               className="bg-white/10 hover:bg-white/20 text-white font-semibold px-8 py-4 rounded-lg transition border border-white/30"
             >
-              Call 1-800-MOLD-FLA
+              Call (954) 231-0508
             </a>
           </div>
         </div>
@@ -244,8 +245,8 @@ export default function LocationsPage() {
             <div>
               <h4 className="text-white font-semibold mb-4">Contact</h4>
               <ul className="space-y-2 text-sm">
-                <li>1-800-MOLD-FLA</li>
-                <li>info@floridamoldpro.com</li>
+                <li>(954) 231-0508</li>
+
                 <li>Available 24/7</li>
               </ul>
             </div>

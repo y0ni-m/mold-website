@@ -1,10 +1,8 @@
 import Link from "next/link";
-import Chatbot from "@/components/Chatbot";
 
 export default function Home() {
   return (
     <div className="min-h-screen">
-      <Chatbot />
       {/* Navigation */}
       <nav className="fixed top-0 w-full bg-white/95 backdrop-blur-sm shadow-sm z-50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -16,9 +14,10 @@ export default function Home() {
             <div className="hidden md:flex items-center space-x-8">
               <Link href="/services" className="text-gray-600 hover:text-teal-600 transition">Services</Link>
               <Link href="/locations" className="text-gray-600 hover:text-teal-600 transition">Locations</Link>
+              <Link href="/blog" className="text-gray-600 hover:text-teal-600 transition">Blog</Link>
               <a href="#about" className="text-gray-600 hover:text-teal-600 transition">About</a>
               <a href="#contact" className="text-gray-600 hover:text-teal-600 transition">Contact</a>
-              <a href="tel:1-800-MOLD-FLA" className="bg-teal-600 text-white px-4 py-2 rounded-lg hover:bg-teal-700 transition">
+              <a href="tel:9542310508" className="bg-teal-600 text-white px-4 py-2 rounded-lg hover:bg-teal-700 transition">
                 Call Now
               </a>
             </div>
@@ -47,8 +46,8 @@ export default function Home() {
                 <a href="#contact" className="bg-amber-500 hover:bg-amber-600 text-white font-semibold px-8 py-4 rounded-lg text-center transition shadow-lg hover:shadow-xl">
                   Get Free Inspection
                 </a>
-                <a href="tel:1-800-MOLD-FLA" className="bg-white/10 hover:bg-white/20 text-white font-semibold px-8 py-4 rounded-lg text-center transition border border-white/30">
-                  1-800-MOLD-FLA
+                <a href="tel:9542310508" className="bg-white/10 hover:bg-white/20 text-white font-semibold px-8 py-4 rounded-lg text-center transition border border-white/30">
+                  (954) 231-0508
                 </a>
               </div>
               <div className="flex items-center gap-8 mt-10 pt-10 border-t border-white/20">
@@ -252,12 +251,12 @@ export default function Home() {
       </section>
 
       {/* Why Florida Section */}
-      <section className="py-20 bg-gradient-to-br from-blue-900 to-blue-800 text-white">
+      <section className="py-20 bg-gradient-to-br from-teal-900 to-teal-800 text-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             <div>
               <h2 className="text-3xl md:text-4xl font-bold mb-6">Why Florida Homes Need Mold Experts</h2>
-              <p className="text-blue-100 text-lg mb-8">
+              <p className="text-teal-100 text-lg mb-8">
                 Florida&apos;s subtropical climate creates the perfect conditions for mold growth.
                 With average humidity levels exceeding 70% and frequent storms, your home is constantly at risk.
               </p>
@@ -295,28 +294,28 @@ export default function Home() {
                   <span className="text-3xl">👃</span>
                   <div>
                     <h4 className="font-medium">Musty Odors</h4>
-                    <p className="text-blue-200 text-sm">Persistent damp, earthy smell in certain areas</p>
+                    <p className="text-teal-200 text-sm">Persistent damp, earthy smell in certain areas</p>
                   </div>
                 </div>
                 <div className="flex items-center gap-4 bg-white/10 rounded-lg p-4">
                   <span className="text-3xl">👁️</span>
                   <div>
                     <h4 className="font-medium">Visible Growth</h4>
-                    <p className="text-blue-200 text-sm">Dark spots on walls, ceilings, or hidden areas</p>
+                    <p className="text-teal-200 text-sm">Dark spots on walls, ceilings, or hidden areas</p>
                   </div>
                 </div>
                 <div className="flex items-center gap-4 bg-white/10 rounded-lg p-4">
                   <span className="text-3xl">💧</span>
                   <div>
                     <h4 className="font-medium">Water Stains</h4>
-                    <p className="text-blue-200 text-sm">Discoloration from past or current water damage</p>
+                    <p className="text-teal-200 text-sm">Discoloration from past or current water damage</p>
                   </div>
                 </div>
                 <div className="flex items-center gap-4 bg-white/10 rounded-lg p-4">
                   <span className="text-3xl">🤧</span>
                   <div>
                     <h4 className="font-medium">Health Symptoms</h4>
-                    <p className="text-blue-200 text-sm">Allergies, respiratory issues when home</p>
+                    <p className="text-teal-200 text-sm">Allergies, respiratory issues when home</p>
                   </div>
                 </div>
               </div>
@@ -554,18 +553,7 @@ export default function Home() {
                   </div>
                   <div>
                     <div className="text-teal-200 text-sm">Call Us 24/7</div>
-                    <a href="tel:1-800-MOLD-FLA" className="text-xl font-semibold hover:text-teal-200">1-800-MOLD-FLA</a>
-                  </div>
-                </div>
-                <div className="flex items-center gap-4">
-                  <div className="w-12 h-12 bg-white/10 rounded-lg flex items-center justify-center">
-                    <svg className="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
-                      <path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/>
-                    </svg>
-                  </div>
-                  <div>
-                    <div className="text-teal-200 text-sm">Email Us</div>
-                    <a href="mailto:info@floridamoldpro.com" className="text-xl font-semibold hover:text-teal-200">info@floridamoldpro.com</a>
+                    <a href="tel:9542310508" className="text-xl font-semibold hover:text-teal-200">(954) 231-0508</a>
                   </div>
                 </div>
                 <div className="flex items-center gap-4">
@@ -670,14 +658,17 @@ export default function Home() {
             <div>
               <h4 className="text-white font-semibold mb-4">Contact</h4>
               <ul className="space-y-2 text-sm">
-                <li>1-800-MOLD-FLA</li>
-                <li>info@floridamoldpro.com</li>
+                <li><a href="tel:9542310508" className="hover:text-teal-400 transition">(954) 231-0508</a></li>
                 <li>Available 24/7</li>
               </ul>
             </div>
           </div>
-          <div className="border-t border-gray-800 mt-12 pt-8 text-sm text-center">
+          <div className="border-t border-gray-800 mt-12 pt-8 text-sm text-center flex flex-col sm:flex-row justify-between items-center gap-4">
             <p>&copy; {new Date().getFullYear()} FloridaMoldPro. All rights reserved. Licensed & Insured.</p>
+            <div className="flex gap-4">
+              <Link href="/privacy" className="hover:text-teal-400 transition">Privacy Policy</Link>
+              <Link href="/terms" className="hover:text-teal-400 transition">Terms of Use</Link>
+            </div>
           </div>
         </div>
       </footer>
