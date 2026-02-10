@@ -2,7 +2,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { getServiceBySlug, getAllServiceSlugs } from "@/data/services";
-import Chatbot from "@/components/Chatbot";
+import Nav from "@/components/Nav";
 
 interface PageProps {
   params: Promise<{ slug: string }>;
@@ -36,29 +36,7 @@ export default async function ServicePage({ params }: PageProps) {
 
   return (
     <div className="min-h-screen">
-      <Chatbot />
-
-      {/* Navigation */}
-      <nav className="fixed top-0 w-full bg-white/95 backdrop-blur-sm shadow-sm z-50">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="flex justify-between items-center h-16">
-            <Link href="/" className="flex items-center">
-              <span className="text-2xl font-bold text-teal-600">FloridaMold</span>
-              <span className="text-2xl font-light text-gray-600">Pro</span>
-            </Link>
-            <div className="hidden md:flex items-center space-x-8">
-              <Link href="/services" className="text-teal-600 font-medium">Services</Link>
-              <Link href="/locations" className="text-gray-600 hover:text-teal-600 transition">Locations</Link>
-              <Link href="/blog" className="text-gray-600 hover:text-teal-600 transition">Blog</Link>
-              <Link href="/#about" className="text-gray-600 hover:text-teal-600 transition">About</Link>
-              <Link href="/#contact" className="text-gray-600 hover:text-teal-600 transition">Contact</Link>
-              <a href="tel:9542310508" className="bg-teal-600 text-white px-4 py-2 rounded-lg hover:bg-teal-700 transition">
-                Call Now
-              </a>
-            </div>
-          </div>
-        </div>
-      </nav>
+      <Nav active="/services" />
 
       {/* Hero Section */}
       <section className="bg-gradient-to-br from-teal-600 to-teal-800 pt-24 pb-16 lg:pt-32 lg:pb-20">
