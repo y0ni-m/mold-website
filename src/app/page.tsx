@@ -72,6 +72,26 @@ export default function Home() {
                     <option value="water">Water Damage</option>
                     <option value="prevention">Prevention Services</option>
                   </select>
+                  <input
+                    type="text"
+                    placeholder="Zip Code"
+                    inputMode="numeric"
+                    pattern="[0-9]{5}"
+                    maxLength={5}
+                    className="w-full px-4 py-3 rounded-lg bg-white/10 border border-white/20 text-white placeholder-teal-200 focus:outline-none focus:border-white/50"
+                  />
+                  <div className="flex items-start gap-3">
+                    <input
+                      type="checkbox"
+                      id="hero-optin"
+                      name="optin"
+                      defaultChecked
+                      className="mt-1 h-4 w-4 text-amber-500 border-white/30 rounded focus:ring-amber-500"
+                    />
+                    <label htmlFor="hero-optin" className="text-sm text-teal-200">
+                      I agree to receive text messages and calls regarding my inquiry. Message and data rates may apply.
+                    </label>
+                  </div>
                   <button type="submit" className="w-full bg-amber-500 hover:bg-amber-600 text-white font-semibold py-4 rounded-lg transition">
                     Get My Free Quote
                   </button>
@@ -577,7 +597,10 @@ export default function Home() {
                 />
                 <input
                   type="text"
-                  placeholder="Property Address"
+                  placeholder="Zip Code"
+                  inputMode="numeric"
+                  pattern="[0-9]{5}"
+                  maxLength={5}
                   className="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:border-teal-500"
                 />
                 <select className="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:border-teal-500 text-gray-600">
@@ -593,6 +616,18 @@ export default function Home() {
                   rows={4}
                   className="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:border-teal-500"
                 ></textarea>
+                <div className="flex items-start gap-3">
+                  <input
+                    type="checkbox"
+                    id="contact-optin"
+                    name="optin"
+                    defaultChecked
+                    className="mt-1 h-4 w-4 text-teal-600 border-gray-300 rounded focus:ring-teal-500"
+                  />
+                  <label htmlFor="contact-optin" className="text-sm text-gray-600">
+                    I agree to receive text messages and calls regarding my inquiry. Message and data rates may apply.
+                  </label>
+                </div>
                 <button type="submit" className="w-full bg-teal-600 hover:bg-teal-700 text-white font-semibold py-4 rounded-lg transition">
                   Get My Free Quote
                 </button>
